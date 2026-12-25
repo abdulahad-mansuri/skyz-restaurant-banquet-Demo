@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Reserve &amp; Visit | Skyz Restaurant &amp; Banquet, Prahlad Nagar</title>
+  <meta name="description" content="Book a rooftop dining table or enquire about banquet hall dates at Skyz Restaurant & Banquet, Shivalik Arcade, Prahlad Nagar, Ahmedabad." />
+  <meta name="theme-color" content="#0F1622" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact" data-header="dark">
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <!-- Concierge Dark Masthead -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Concierge &amp; Reservations</span>
+        <h1>Reserve &amp; <em>Visit Skyz</em></h1>
+        <p>Book a sunset rooftop table, schedule a private banquet walkthrough, or get instant Google Maps directions to Shivalik Arcade, Prahlad Nagar.</p>
+      </div>
+    </section>
+
+    <!-- Split Info + Interactive Tabbed Booking Console -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Midnight Venue Card -->
+          <aside class="info-panel reveal">
+            <div>
+              <div class="pill pill-glass" id="contactLiveStatus" style="margin-bottom:14px;">
+                <span class="live-dot"></span> Checking live status...
+              </div>
+              <h2 style="color:#fff; font-size:32px;">Plan Your Arrival</h2>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+              <div>
+                <small>Address</small>
+                <p>3rd Floor, Shivalik Arcade, Opp. Prahlad Nagar Garden, Anand Nagar Road, Prahlad Nagar, Ahmedabad, Gujarat 380015</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <small>Opening Hours (Daily)</small>
+                <p>Lunch: 11:30 AM – 3:30 PM<br />Dinner &amp; Rooftop: 7:00 PM – 11:00 PM</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <small>Direct Line</small>
+                <p><a href="tel:+918238097831" style="color:var(--gold-bright); font-weight:700; font-size:16px;">+91 82380 97831</a><br />Valet parking &amp; wheelchair lift available</p>
+              </div>
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:4px;">
+              <a href="tel:+918238097831" class="btn btn-gold btn-sm">Call Now</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Skyz+Restaurant+and+Banquet+Shivalik+Arcade+Prahlad+Nagar+Ahmedabad" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm">Directions →</a>
+            </div>
+          </aside>
+
+          <!-- Tabbed Booking Form -->
+          <div class="form-panel reveal">
+            <div class="seg-tabs" role="tablist" aria-label="Booking type">
+              <button type="button" class="seg-tab active" data-form-tab="table">Table Reservation</button>
+              <button type="button" class="seg-tab" data-form-tab="banquet">Banquet Enquiry</button>
+            </div>
+
+            <!-- Table Reservation Form -->
+            <form id="tableReserveForm">
+              <div class="form-row">
+                <div class="field">
+                  <label for="tbName">Full Name</label>
+                  <input type="text" id="tbName" placeholder="e.g., Aarav Patel" required />
+                </div>
+                <div class="field">
+                  <label for="tbPhone">Mobile Number</label>
+                  <input type="tel" id="tbPhone" placeholder="+91 98xxx xxxxx" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="tbDate">Preferred Date</label>
+                  <input type="date" id="tbDate" required />
+                </div>
+                <div class="field">
+                  <label for="tbSlot">Dining Slot</label>
+                  <select id="tbSlot">
+                    <option>Lunch • 12:30 PM</option>
+                    <option>Lunch • 1:30 PM</option>
+                    <option selected>Dinner • 7:30 PM</option>
+                    <option>Dinner • 8:30 PM</option>
+                    <option>Late Dinner • 9:30 PM</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="tbGuests">Number of Guests</label>
+                  <select id="tbGuests">
+                    <option>2 Guests</option>
+                    <option selected>4 Guests</option>
+                    <option>6 Guests</option>
+                    <option>8–12 Guests</option>
+                    <option>15+ Group Dinner</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="tbSeating">Seating Preference</label>
+                  <select id="tbSeating">
+                    <option>Open-Air Rooftop Terrace</option>
+                    <option>Indoor AC Fine Dining</option>
+                    <option>Candlelight Corner Table</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="tbNotes">Special Request (Optional)</label>
+                <textarea id="tbNotes" placeholder="Anniversary cake, Jain menu preference, high chair..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold btn-block btn-lg">Prepare Table Request →</button>
+              <div class="form-success" id="tableSuccessBox"></div>
+            </form>
+
+            <!-- Banquet Event Enquiry Form -->
+            <form id="banquetEnquiryForm" style="display:none;">
+              <div class="form-row">
+                <div class="field">
+                  <label for="bqName">Host Name</label>
+                  <input type="text" id="bqName" placeholder="e.g., Priya Shah" required />
+                </div>
+                <div class="field">
+                  <label for="bqPhone">Phone / WhatsApp</label>
+                  <input type="tel" id="bqPhone" placeholder="+91 98xxx xxxxx" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="bqEvent">Event Type</label>
+                  <select id="bqEvent">
+                    <option>Wedding / Reception</option>
+                    <option>Engagement / Sangeet</option>
+                    <option>Birthday / Anniversary</option>
+                    <option>Corporate Dinner</option>
+                    <option>Baby Shower / Family Get-Together</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="bqHall">Preferred Space</label>
+                  <select id="bqHall">
+                    <option>Crystal Grand Hall 1</option>
+                    <option>Sapphire Hall 2</option>
+                    <option>Skyz Rooftop Terrace</option>
+                    <option>Combined Hall + Terrace</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="bqDate">Tentative Event Date</label>
+                  <input type="date" id="bqDate" required />
+                </div>
+                <div class="field">
+                  <label for="bqGuests">Expected Guests</label>
+                  <input type="number" id="bqGuests" min="30" max="750" value="200" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="bqPkg">Buffet Package Preference</label>
+                <select id="bqPkg">
+                  <option>Classic Veg (₹610 / plate)</option>
+                  <option selected>Signature Feast (₹750 / plate)</option>
+                  <option>Royal Celebration (₹900 / plate)</option>
+                  <option>Need Custom Jain / Live Counter Quote</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bqNotes">Additional Notes (Decor / Live Counters)</label>
+                <textarea id="bqNotes" placeholder="Tell us about decor theme, DJ/acoustic music, or lunch/dinner slot..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark btn-block btn-lg">Prepare Banquet Enquiry →</button>
+              <div class="form-success" id="banquetSuccessBox"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Embedded Map -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">Find Us</span>
+            <h2>Opposite Prahlad Nagar <em>Garden</em></h2>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Skyz+Restaurant+and+Banquet+Shivalik+Arcade+Prahlad+Nagar+Ahmedabad" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Open in Google Maps →</a>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe
+            title="Skyz Restaurant & Banquet Location Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Shivalik+Arcade+Prahlad+Nagar+Ahmedabad&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Printable Table QR Card -->
+    <section class="section">
+      <div class="container">
+        <div class="qr-card reveal">
+          <div class="qr-frame">
+            <img id="tableQrImg" width="150" height="150" alt="Scan to open Skyz digital pure-veg menu" />
+          </div>
+          <div style="flex:1; min-width:240px;">
+            <span class="eyebrow" style="color:var(--gold-bright);">Tabletop Digital Access</span>
+            <h2 style="color:#fff; margin:8px 0 8px;">Scan for our Pure-Veg <em>Digital Menu</em></h2>
+            <p style="margin:0 0 18px; color:var(--ink-light-muted); font-size:14.5px; max-width:48ch;">
+              Place this printable QR card on rooftop and indoor tables so guests browse our 28-dish Jain-friendly menu straight on their phones.
+            </p>
+            <button type="button" class="btn btn-gold btn-sm no-print" id="printQrBtn">Print Table QR Card</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+  <script src="app.js"></script>
+</body>
+</html>

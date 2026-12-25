@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gallery &amp; Experience | Skyz Restaurant &amp; Banquet</title>
+  <meta name="description" content="Tour Skyz Restaurant & Banquet’s twilight rooftop dining, Crystal & Sapphire banquet halls, luxury catering buffets, and signature dishes." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="gallery">
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <!-- Clean Editorial Gallery Masthead -->
+    <section class="page-hero ivory">
+      <div class="container" style="text-align:center;">
+        <span class="eyebrow">Visual Tour</span>
+        <h1>The Skyz <em>Experience</em></h1>
+        <p style="margin-inline:auto;">Tap any photograph to open our full-screen swipeable gallery — twilight rooftops, chandelier halls, and crafted plates.</p>
+      </div>
+    </section>
+
+    <!-- Filterable Bento Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-pills-row" id="galleryFilterRow" role="tablist" aria-label="Filter gallery"></div>
+        <div class="gallery-bento" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Hospitality Story Pillars -->
+    <section class="section section-dark on-dark">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">Our Philosophy</span>
+          <h2>Why Ahmedabad celebrates <em>above</em></h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <span class="eyebrow no-line">01 • Ambiance</span>
+            <h3 style="color:#fff; font-size:28px;">Skyline Calm in Prahlad Nagar</h3>
+            <p style="font-family:var(--font-sans); font-style:normal; font-size:14.5px; color:var(--ink-light-muted);">Warm brass lanterns, acoustic live music, and airy rooftop seating designed to feel miles away from city rush while staying centrally located.</p>
+          </article>
+          <article class="review-card reveal">
+            <span class="eyebrow no-line">02 • Culinary Craft</span>
+            <h3 style="color:#fff; font-size:28px;">100% Pure Veg &amp; Jain Integrity</h3>
+            <p style="font-family:var(--font-sans); font-style:normal; font-size:14.5px; color:var(--ink-light-muted);">Every sauce, flatbread, and dessert is prepared fresh in-house with dedicated Jain stations and zero compromise on authentic spice balance.</p>
+          </article>
+          <article class="review-card reveal">
+            <span class="eyebrow no-line">03 • Hospitality</span>
+            <h3 style="color:#fff; font-size:28px;">Stress-Free Event Orchestration</h3>
+            <p style="font-family:var(--font-sans); font-style:normal; font-size:14.5px; color:var(--ink-light-muted);">From valet greeting to final farewell dessert, our experienced managers handle decor coordination, seating flow, and guest comfort seamlessly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guest Stories Wall -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">Verified Impressions</span>
+          <h2>Words from our <em>guests</em></h2>
+        </div>
+        <div class="reviews-grid" id="galleryReviewsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Touch-Swipeable Lightbox -->
+  <div class="lightbox" id="skyzLightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <button type="button" class="lb-btn lb-close" id="lbCloseBtn" aria-label="Close lightbox">×</button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrevBtn" aria-label="Previous image">‹</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="" />
+    </div>
+    <div class="lb-caption">
+      <strong id="lbTitle"></strong>
+      <span id="lbCat"></span>
+    </div>
+    <button type="button" class="lb-btn lb-next" id="lbNextBtn" aria-label="Next image">›</button>
+  </div>
+
+  <div id="siteFooterMount"></div>
+  <script src="app.js"></script>
+</body>
+</html>

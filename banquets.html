@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Banquet Halls &amp; Event Estimator | Skyz Restaurant &amp; Banquet</title>
+  <meta name="description" content="Explore Crystal Hall, Sapphire Hall & Skyz Rooftop Terrace in Prahlad Nagar (30–750 guests). Calculate your event catering budget instantly." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="banquets">
+  <div id="siteHeaderMount"></div>
+
+  <main>
+    <!-- Clean Architectural Ivory Masthead -->
+    <section class="page-hero ivory">
+      <div class="container">
+        <span class="eyebrow">Weddings • Engagements • Corporate Galas</span>
+        <h1>Grand Banquet <em>Spaces</em></h1>
+        <p>Three versatile venues at Shivalik Arcade — host an intimate 30-guest celebration or combine indoor halls with our starlit terrace for up to 750 guests.</p>
+      </div>
+    </section>
+
+    <!-- Interactive Hall Switcher Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="hall-tabs" id="hallTabs" role="tablist" aria-label="Select Banquet Hall"></div>
+        <div class="hall-feature reveal" id="hallFeatureStage"></div>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Comparison Matrix -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">Quick Comparison</span>
+          <h2>Choose the right <em>canvas</em></h2>
+          <p>All three spaces include complimentary valet parking, wheelchair access, power backup, and pure-vegetarian in-house catering.</p>
+        </div>
+        <div class="compare-grid" id="hallCompareGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Event Budget Estimator -->
+    <section class="section" id="estimator">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">Instant Planning Tool</span>
+          <h2>Event Budget <em>Estimator</em></h2>
+          <p>Pick your hall, occasion, guest count, and catering tier for an immediate estimate — then send directly to our coordinator on WhatsApp.</p>
+        </div>
+
+        <div class="estimator-shell reveal">
+          <div class="est-controls">
+            <div>
+              <div class="est-label"><span>1. Preferred Venue</span></div>
+              <div class="est-options">
+                <button type="button" class="est-chip active" data-est-hall="Crystal Grand Hall 1">Crystal Hall 1</button>
+                <button type="button" class="est-chip" data-est-hall="Sapphire Hall 2">Sapphire Hall 2</button>
+                <button type="button" class="est-chip" data-est-hall="Skyz Rooftop Terrace">Rooftop Terrace</button>
+                <button type="button" class="est-chip" data-est-hall="Combined Hall + Terrace">Combined (Up to 750)</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="est-label"><span>2. Occasion Type</span></div>
+              <div class="est-options">
+                <button type="button" class="est-chip active" data-est-event="Wedding / Reception">Wedding / Reception</button>
+                <button type="button" class="est-chip" data-est-event="Engagement / Sangeet">Engagement / Sangeet</button>
+                <button type="button" class="est-chip" data-est-event="Birthday / Anniversary">Birthday / Anniversary</button>
+                <button type="button" class="est-chip" data-est-event="Corporate Dinner">Corporate Gala</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="est-label">
+                <span>3. Expected Guest Count</span>
+                <strong id="estGuestVal" style="font-family:var(--font-mono); color:#fff;">200 Guests</strong>
+              </div>
+              <input type="range" id="estGuestRange" class="est-range" min="30" max="750" step="10" value="200" aria-label="Expected Guest Count" />
+              <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:11px; color:var(--ink-light-muted); margin-top:4px;">
+                <span>30 pax</span><span>250</span><span>500</span><span>750 pax</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="est-label"><span>4. Pure-Veg Buffet Tier</span></div>
+              <div class="est-options">
+                <button type="button" class="est-chip" data-est-rate="610" data-est-tier="Classic Veg">Classic (₹610)</button>
+                <button type="button" class="est-chip active" data-est-rate="750" data-est-tier="Signature Feast">Signature (₹750)</button>
+                <button type="button" class="est-chip" data-est-rate="900" data-est-tier="Royal Celebration">Royal (₹900)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="est-summary">
+            <span class="eyebrow" style="color:var(--gold-bright);">Estimated Catering Total</span>
+            <div class="est-big-price" id="estTotalPrice">₹1,50,000</div>
+            <p style="margin:0; font-size:12.5px; color:var(--ink-light-muted);">Indicative pure-veg catering estimate excluding GST &amp; custom floral decor. Hall rental often waived with minimum guarantee.</p>
+
+            <div style="margin-top:6px;">
+              <div class="est-row"><span>Venue</span><strong id="estSumHall">Crystal Grand Hall 1</strong></div>
+              <div class="est-row"><span>Event</span><strong id="estSumEvent">Wedding / Reception</strong></div>
+              <div class="est-row"><span>Package</span><strong id="estSumTier">Signature Feast (₹750/plate)</strong></div>
+              <div class="est-row" style="border:none;"><span>Guests</span><strong id="estSumGuests">200 pax</strong></div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:10px; margin-top:auto;">
+              <a id="estWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold btn-block">Send Estimate on WhatsApp →</a>
+              <a id="estBookBtn" href="contact.html?tab=banquet" class="btn btn-outline-light btn-block">Schedule Venue Walkthrough</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue Amenities -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">Every Detail Handled</span>
+          <h2>Banquet <em>Amenities</em></h2>
+        </div>
+        <div class="amenities-grid">
+          <div class="amenity-card reveal"><h4>Valet &amp; Ample Parking</h4><p>Smooth arrival experience at Shivalik Arcade for large wedding convoys.</p></div>
+          <div class="amenity-card reveal"><h4>In-House Floral Decor</h4><p>Custom mandap, entrance arches, fairy-light canopies &amp; stage themes.</p></div>
+          <div class="amenity-card reveal"><h4>100% Pure Veg &amp; Jain</h4><p>Dedicated separate prep zones crafted by our seasoned banquet chefs.</p></div>
+          <div class="amenity-card reveal"><h4>Full Power Backup</h4><p>Uninterrupted lighting, AC, sound &amp; kitchen service all evening.</p></div>
+          <div class="amenity-card reveal"><h4>Wheelchair Accessible</h4><p>Step-free lifts, parking access &amp; spacious restrooms for elders.</p></div>
+          <div class="amenity-card reveal"><h4>AV &amp; Stage Acoustics</h4><p>Pro sound systems, wireless mics, LED screen &amp; DJ compatibility.</p></div>
+          <div class="amenity-card reveal"><h4>Bridal &amp; VIP Suites</h4><p>Private air-conditioned dressing and relaxation rooms near the hall.</p></div>
+          <div class="amenity-card reveal"><h4>Event Concierge</h4><p>Dedicated floor manager coordinating timing, seating &amp; live counters.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooterMount"></div>
+  <script src="app.js"></script>
+</body>
+</html>
